@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/walter-kifwolo-4a997426a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://stackoverflow.com/users/17056651/walter-lugalai"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="https://walterlugalia-portfolio.kifwolow.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-00B140?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
@@ -117,6 +118,7 @@ I am open to Flutter and mobile development roles, and to projects where I can b
 
 - 💼 LinkedIn: [walter-kifwolo](https://www.linkedin.com/in/walter-kifwolo-4a997426a)
 - 💬 Stack Overflow: [walter-lugalai](https://stackoverflow.com/users/17056651/walter-lugalai)
+- 🌐 Portfolio: [walterlugalia-portfolio.kifwolow.workers.dev](https://walterlugalia-portfolio.kifwolow.workers.dev/)
 - 📍 Nairobi, Kenya
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:000000&height=100&section=footer" width="100%" alt="" />
